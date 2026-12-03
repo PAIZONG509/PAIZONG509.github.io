@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yixiang Zhao — Computer Science Portfolio</title>
+  <meta name="description" content="Personal portfolio of a Computer Science student at Xi'an Jiaotong-Liverpool University: networking, distributed computing and machine learning projects.">
+  <meta name="author" content="Yixiang Zhao">
+  <meta name="theme-color" content="#0b1220">
+
+  <!-- Open Graph tags: what a link preview shows when the page is shared -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Yixiang Zhao — Computer Science Portfolio">
+  <meta property="og:description" content="Networking, distributed computing and machine learning course projects.">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <nav class="nav" aria-label="Primary">
+      <a class="nav__brand" href="#top">
+        <span class="nav__mark" aria-hidden="true">ZY</span>
+        <span data-bind="name">Yixiang Zhao</span>
+      </a>
+      <button class="nav__toggle" id="nav-toggle" aria-expanded="false"
+              aria-controls="nav-menu" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <button class="theme-toggle" id="theme-toggle" type="button"
+                  aria-label="Switch colour theme" title="Switch colour theme">
+            <span class="theme-toggle__icon" aria-hidden="true">◐</span>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ---------------------------------------------------------------- hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__inner">
+        <p class="hero__eyebrow">BSc Computer Science · Xi'an Jiaotong-Liverpool University</p>
+        <h1 class="hero__title" id="hero-title">
+          Hi, I'm <span class="accent" data-bind="name">Yixiang Zhao</span>.<br>
+          I build and measure <span id="typed" class="typed" aria-live="polite"></span><span class="caret" aria-hidden="true">|</span>
+        </h1>
+        <p class="hero__lede">
+          Third-year Computer Science student at the Academy of AI and Advanced Technology.
+          My interests are computer networks, distributed data processing and applied machine
+          learning — especially understanding <em>why</em> a system behaves the way it does,
+          not just that it runs.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#projects">See my projects</a>
+          <a class="btn btn--ghost" href="https://github.com/PAIZONG509"
+             data-bind-href="github" rel="noopener">GitHub</a>
+        </div>
+        <dl class="hero__stats">
+          <div><dt>Modules</dt><dd>8+</dd></div>
+          <div><dt>Course projects</dt><dd>5</dd></div>
+          <div><dt>Languages</dt><dd>4</dd></div>
+        </dl>
+      </div>
+      <div class="hero__art" aria-hidden="true">
+        <!-- pure SVG so the page has no external dependency -->
+        <svg viewBox="0 0 320 320" role="img" aria-label="">
+          <defs>
+            <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#38bdf8" stop-opacity=".55"/>
+              <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <circle cx="160" cy="160" r="150" fill="url(#glow)"/>
+          <g stroke="#38bdf8" stroke-opacity=".65" fill="none">
+            <circle cx="160" cy="160" r="52"/>
+            <circle cx="160" cy="160" r="92" stroke-dasharray="4 6"/>
+            <circle cx="160" cy="160" r="128" stroke-dasharray="2 10"/>
+            <path d="M160 32v64M160 224v64M32 160h64M224 160h64"/>
+          </g>
+          <g fill="#38bdf8">
+            <circle cx="160" cy="108" r="6"/>
+            <circle cx="252" cy="160" r="6"/>
+            <circle cx="160" cy="252" r="6"/>
+            <circle cx="68" cy="160" r="6"/>
+            <circle cx="160" cy="160" r="9" fill="#f472b6"/>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- --------------------------------------------------------------- about -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <h2 class="section__title" id="about-title"><span>01</span> About me</h2>
+      <div class="about">
+        <div class="about__text">
+          <p>
+            I am studying Computer Science at Xi'an Jiaotong-Liverpool University, Taicang.
+            I enjoy the parts of computing where theory meets a stopwatch: a socket protocol
+            whose latency I can measure, a MapReduce job whose shuffle I can count, a model
+            whose ROC curve I can read.
+          </p>
+          <p>
+            In CSI205TC <em>Networking and Distributed Computing</em> I implemented a TCP and a
+            UDP video streaming protocol, deployed this site on GitHub Pages and analysed the
+            HTTP/TLS traffic behind it, wrote a MapReduce word counter in plain Python,
+            compared Hadoop with Apache Spark on the same dataset, and trained a Spark MLlib
+            classifier end to end.
+          </p>
+          <p>
+            Outside the curriculum I am interested in network measurement, reproducible
+            experiments and clear technical writing.
+          </p>
+        </div>
+        <ul class="timeline">
+          <li>
+            <span class="timeline__when">2023 — 2027</span>
+            <span class="timeline__what">BSc Computer Science, XJTLU</span>
+            <span class="timeline__note">Academy of AI and Advanced Technology, Taicang</span>
+          </li>
+          <li>
+            <span class="timeline__when">2025</span>
+            <span class="timeline__what">Coursework: networking &amp; distributed computing</span>
+            <span class="timeline__note">Sockets, MapReduce, Hadoop, Spark, MLlib</span>
+          </li>
+          <li>
+            <span class="timeline__when">Now</span>
+            <span class="timeline__what">Looking for a final-year project</span>
+            <span class="timeline__note">Network measurement · distributed data systems</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------ projects -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <h2 class="section__title" id="projects-title"><span>02</span> Projects</h2>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button class="chip is-active" data-filter="all">All</button>
+        <button class="chip" data-filter="networks">Networks</button>
+        <button class="chip" data-filter="distributed">Distributed</button>
+        <button class="chip" data-filter="ml">Machine learning</button>
+      </div>
+      <div class="cards" id="project-grid">
+        <article class="card" data-tags="networks">
+          <p class="card__tag">Networks · Python</p>
+          <h3>TCP vs UDP video streaming</h3>
+          <p>
+            A frame-accurate video streaming protocol implemented twice — once over a TCP byte
+            stream with length-prefixed framing, once over UDP with MTU-safe fragmentation and
+            reassembly. Both were pushed through an emulated bottleneck link to compare
+            delivery, latency and jitter.
+          </p>
+          <p class="card__meta">Measured: 12.15 Mbit/s, 180 frames, 4 link conditions</p>
+        </article>
+        <article class="card" data-tags="networks">
+          <p class="card__tag">Networks · Web</p>
+          <h3>This portfolio on GitHub Pages</h3>
+          <p>
+            A hand-written static site (no build step, no framework) served by GitHub Pages
+            over HTTPS, used as the subject of a DNS → TCP → TLS → HTTP/2 network analysis
+            with <code>nslookup</code>, <code>ping</code>, <code>tracert</code> and packet
+            capture.
+          </p>
+          <p class="card__meta">Stack: HTML5, CSS Grid, vanilla JavaScript</p>
+        </article>
+        <article class="card" data-tags="distributed">
+          <p class="card__tag">Distributed · Python</p>
+          <h3>MapReduce from scratch</h3>
+          <p>
+            The MapReduce model written in plain Python: explicit map, shuffle and reduce
+            stages with file-based intermediate output, so each stage could run on a different
+            machine without a framework.
+          </p>
+          <p class="card__meta">Validated against the week-9 lab example</p>
+        </article>
+        <article class="card" data-tags="distributed">
+          <p class="card__tag">Distributed · Hadoop / Spark</p>
+          <h3>Word count: Hadoop vs Spark</h3>
+          <p>
+            The same corpus counted with Hadoop MapReduce (Java and Streaming) and with
+            Apache Spark (RDD and DataFrame API), then compared for implementation effort,
+            execution model and runtime across dataset sizes.
+          </p>
+          <p class="card__meta">Spark 3.5.9 · Hadoop 3.5.0</p>
+        </article>
+        <article class="card" data-tags="ml">
+          <p class="card__tag">Machine learning · Spark MLlib</p>
+          <h3>Income prediction with MLlib</h3>
+          <p>
+            An end-to-end Spark MLlib pipeline: schema definition, cleansing, string indexing,
+            one-hot encoding, scaling, cross-validated model selection and evaluation with
+            AUC, precision/recall and a confusion matrix.
+          </p>
+          <p class="card__meta">Binary classification · cross-validated</p>
+        </article>
+        <article class="card" data-tags="networks">
+          <p class="card__tag">Networks · Measurement</p>
+          <h3>Latency and jitter measurement harness</h3>
+          <p>
+            A small experiment runner that starts servers, clients and an impairment proxy in
+            the right order, repeats each configuration, and writes machine-readable results
+            so every figure in the report can be regenerated from raw data.
+          </p>
+          <p class="card__meta">Reproducible: one command per experiment matrix</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------------- skills -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <h2 class="section__title" id="skills-title"><span>03</span> Skills</h2>
+      <div class="skills">
+        <div class="skills__group">
+          <h3>Languages</h3>
+          <ul>
+            <li>Python <span class="bar"><i style="width:92%"></i></span></li>
+            <li>Java <span class="bar"><i style="width:70%"></i></span></li>
+            <li>JavaScript <span class="bar"><i style="width:65%"></i></span></li>
+            <li>SQL <span class="bar"><i style="width:60%"></i></span></li>
+          </ul>
+        </div>
+        <div class="skills__group">
+          <h3>Systems &amp; data</h3>
+          <ul>
+            <li>Linux / bash</li>
+            <li>Hadoop HDFS &amp; MapReduce</li>
+            <li>Apache Spark (RDD, SQL, MLlib)</li>
+            <li>Wireshark, ping, traceroute, nslookup</li>
+            <li>Git &amp; GitHub Pages</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- contact -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <h2 class="section__title" id="contact-title"><span>04</span> Contact</h2>
+      <p class="contact__lede">
+        The fastest way to reach me is by email. I am happy to talk about networks,
+        distributed systems or anything that needs measuring.
+      </p>
+      <ul class="contact__list">
+        <li>
+          <span>GitHub</span>
+          <a href="https://github.com/PAIZONG509" data-bind-href="github"
+             rel="noopener">github.com/PAIZONG509</a>
+        </li>
+        <li>
+          <span>Location</span>
+          <span>Taicang, Jiangsu, China</span>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      © <span id="year">2026</span> <span data-bind="name">Yixiang Zhao</span>.
+      Built by hand with HTML, CSS and JavaScript. Hosted on GitHub Pages.
+    </p>
+    <p class="site-footer__meta">
+      Last deployed: <time id="deployed" datetime="2026-12-01">2026-12-01</time>
+    </p>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

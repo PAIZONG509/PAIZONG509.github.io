@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 — Page not found</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="That page does not exist on this site.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* the 404 page reuses the site stylesheet and only adds what it needs */
+    .error {
+      max-width: 42rem;
+      margin: 0 auto;
+      padding: clamp(3rem, 10vw, 7rem) 1.25rem;
+      text-align: center;
+    }
+    .error__code {
+      font-family: var(--mono);
+      font-size: clamp(4rem, 16vw, 8rem);
+      line-height: 1;
+      margin: 0;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      letter-spacing: -.04em;
+    }
+    .error__title { font-size: clamp(1.2rem, 3vw, 1.6rem); margin: 1rem 0 .75rem; }
+    .error__text { color: var(--text-dim); margin: 0 auto 2rem; max-width: 34rem; }
+    .error__actions { display: flex; gap: .75rem; justify-content: center; flex-wrap: wrap; }
+    .error__hint {
+      margin-top: 2.5rem;
+      font-family: var(--mono);
+      font-size: .78rem;
+      color: var(--text-dim);
+    }
+  </style>
+</head>
+<body>
+  <main class="error">
+    <p class="error__code">404</p>
+    <h1 class="error__title">This page took a wrong turn at the router</h1>
+    <p class="error__text">
+      The address you asked for does not exist on this site. It may have been
+      renamed, or the link that brought you here may be out of date.
+    </p>
+    <div class="error__actions">
+      <a class="btn btn--primary" href="/">Back to the homepage</a>
+      <a class="btn btn--ghost" href="https://github.com/PAIZONG509"
+         rel="noopener">My GitHub</a>
+    </div>
+    <p class="error__hint">
+      served by GitHub Pages &middot; <span id="path">/</span>
+    </p>
+  </main>
+
+  <script>
+    // show the path that was requested, so a broken link is easy to diagnose
+    document.getElementById("path").textContent =
+      window.location.pathname + window.location.search;
+  </script>
+</body>
+</html>
