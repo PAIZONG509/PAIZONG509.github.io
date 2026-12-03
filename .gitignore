@@ -1,0 +1,5 @@
+﻿# local evidence and report assets: kept out of the public repository
+# (network_evidence/ contains campus IP addresses and the DNS server name)
+network_evidence/
+figures/
+*.zip
